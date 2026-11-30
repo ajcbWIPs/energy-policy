@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:35:53+00:00",
+  "updated": "2026-11-30T08:29:34+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -14,21 +14,21 @@
       "value": 91.8,
       "as_of": "2026-11-24",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "fetched": "2026-11-29T20:35:20+00:00",
+      "fetched": "2026-11-30T08:28:59+00:00",
       "stale": false
     },
     "us_gulf_ulsd_usd_gal": {
       "value": 3.636,
       "as_of": "2026-11-24",
       "source": "https://fred.stlouisfed.org/series/DDFUELUSGULF",
-      "fetched": "2026-11-29T20:35:20+00:00",
+      "fetched": "2026-11-30T08:28:59+00:00",
       "stale": false
     },
     "usd_per_aud": {
       "value": 0.6639,
       "as_of": "2026-11-20",
       "source": "https://fred.stlouisfed.org/series/DEXUSAL",
-      "fetched": "2026-11-29T20:35:20+00:00",
+      "fetched": "2026-11-30T08:28:59+00:00",
       "stale": false
     },
     "nem": {
@@ -64,63 +64,63 @@
       "stale": true
     },
     "retail_fuel": {
-      "retail_diesel_aud_l": 2.58,
-      "retail_diesel_change_7d_pct": -3,
-      "retail_petrol_aud_l": 2.08,
-      "as_of": "2026-11-18",
+      "retail_diesel_aud_l": 2.52,
+      "retail_diesel_change_7d_pct": -2,
+      "retail_petrol_aud_l": 2.0,
+      "as_of": "2026-11-25",
       "source": "https://fuelplan.gov.au/fuel-statistics",
       "cities": {
         "SYD": {
-          "petrol_aud_l": 2.11,
-          "petrol_change_7d_pct": -5,
-          "diesel_aud_l": 2.61,
-          "diesel_change_7d_pct": -3
+          "petrol_aud_l": 2.02,
+          "petrol_change_7d_pct": -4,
+          "diesel_aud_l": 2.55,
+          "diesel_change_7d_pct": -2
         },
         "MEL": {
-          "petrol_aud_l": 2.09,
-          "petrol_change_7d_pct": -6,
-          "diesel_aud_l": 2.61,
-          "diesel_change_7d_pct": -3
-        },
-        "BRIS": {
-          "petrol_aud_l": 2.12,
+          "petrol_aud_l": 1.98,
           "petrol_change_7d_pct": -5,
-          "diesel_aud_l": 2.63,
-          "diesel_change_7d_pct": -3
-        },
-        "ADEL": {
-          "petrol_aud_l": 2.0,
-          "petrol_change_7d_pct": -7,
           "diesel_aud_l": 2.54,
           "diesel_change_7d_pct": -3
         },
-        "PER": {
-          "petrol_aud_l": 2.07,
-          "petrol_change_7d_pct": -3,
-          "diesel_aud_l": 2.53,
+        "BRIS": {
+          "petrol_aud_l": 2.04,
+          "petrol_change_7d_pct": -4,
+          "diesel_aud_l": 2.57,
+          "diesel_change_7d_pct": -2
+        },
+        "ADEL": {
+          "petrol_aud_l": 1.92,
+          "petrol_change_7d_pct": -4,
+          "diesel_aud_l": 2.47,
           "diesel_change_7d_pct": -3
+        },
+        "PER": {
+          "petrol_aud_l": 2.01,
+          "petrol_change_7d_pct": -3,
+          "diesel_aud_l": 2.48,
+          "diesel_change_7d_pct": -2
         },
         "CBR": {
-          "petrol_aud_l": 2.27,
-          "petrol_change_7d_pct": -5,
-          "diesel_aud_l": 2.73,
-          "diesel_change_7d_pct": -3
+          "petrol_aud_l": 2.21,
+          "petrol_change_7d_pct": -2,
+          "diesel_aud_l": 2.72,
+          "diesel_change_7d_pct": 0
         },
         "HOB": {
-          "petrol_aud_l": 2.22,
-          "petrol_change_7d_pct": -6,
-          "diesel_aud_l": 2.67,
-          "diesel_change_7d_pct": -3
+          "petrol_aud_l": 2.06,
+          "petrol_change_7d_pct": -7,
+          "diesel_aud_l": 2.56,
+          "diesel_change_7d_pct": -4
         },
         "DAR": {
-          "petrol_aud_l": 2.34,
-          "petrol_change_7d_pct": -2,
-          "diesel_aud_l": 2.69,
-          "diesel_change_7d_pct": -4
+          "petrol_aud_l": 2.31,
+          "petrol_change_7d_pct": -1,
+          "diesel_aud_l": 2.63,
+          "diesel_change_7d_pct": -2
         }
       },
       "stock_outlook": "Stocks of fuel remain healthy, with petrol stocks above average and diesel and jet fuel stocks similar to pre-conflict, long term averages, offering some buffer if future challenges emerge.",
-      "fetched": "2026-11-29T20:35:21+00:00",
+      "fetched": "2026-11-30T08:29:02+00:00",
       "stale": false
     }
   },
