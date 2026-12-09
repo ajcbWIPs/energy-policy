@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:34:41+00:00",
+  "updated": "2026-12-09T11:30:35+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -14,21 +14,21 @@
       "value": 98.28,
       "as_of": "2026-12-01",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "fetched": "2026-12-08T18:34:08+00:00",
+      "fetched": "2026-12-09T11:30:01+00:00",
       "stale": false
     },
     "us_gulf_ulsd_usd_gal": {
       "value": 3.737,
       "as_of": "2026-12-01",
       "source": "https://fred.stlouisfed.org/series/DDFUELUSGULF",
-      "fetched": "2026-12-08T18:34:08+00:00",
+      "fetched": "2026-12-09T11:30:01+00:00",
       "stale": false
     },
     "usd_per_aud": {
-      "value": 0.6621,
-      "as_of": "2026-11-23",
+      "value": 0.6597,
+      "as_of": "2026-12-04",
       "source": "https://fred.stlouisfed.org/series/DEXUSAL",
-      "fetched": "2026-12-08T18:34:09+00:00",
+      "fetched": "2026-12-09T11:30:02+00:00",
       "stale": false
     },
     "nem": {
@@ -120,13 +120,13 @@
         }
       },
       "stock_outlook": "Stocks of fuel remain healthy, with petrol stocks above average and diesel and jet fuel stocks similar to pre-conflict, long term averages, offering some buffer if future challenges emerge.",
-      "fetched": "2026-12-08T18:34:10+00:00",
+      "fetched": "2026-12-09T11:30:03+00:00",
       "stale": false
     }
   },
   "derived": {
-    "brent_aud_c_per_l": 93.4,
-    "us_gulf_ulsd_aud_c_per_l": 149.1
+    "brent_aud_c_per_l": 93.7,
+    "us_gulf_ulsd_aud_c_per_l": 149.6
   },
   "status": {
     "brent_usd_bbl": "ok",
