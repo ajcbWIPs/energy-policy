@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:15:06+00:00",
+  "updated": "2026-12-15T13:59:59+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -14,21 +14,21 @@
       "value": 101.36,
       "as_of": "2026-12-08",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "fetched": "2026-12-14T14:14:13+00:00",
+      "fetched": "2026-12-15T13:59:08+00:00",
       "stale": false
     },
     "us_gulf_ulsd_usd_gal": {
       "value": 3.217,
       "as_of": "2026-12-08",
       "source": "https://fred.stlouisfed.org/series/DDFUELUSGULF",
-      "fetched": "2026-12-14T14:14:24+00:00",
+      "fetched": "2026-12-15T13:59:16+00:00",
       "stale": false
     },
     "usd_per_aud": {
-      "value": 0.6597,
-      "as_of": "2026-12-04",
+      "value": 0.6528,
+      "as_of": "2026-12-11",
       "source": "https://fred.stlouisfed.org/series/DEXUSAL",
-      "fetched": "2026-12-14T14:14:33+00:00",
+      "fetched": "2026-12-15T13:59:25+00:00",
       "stale": false
     },
     "nem": {
@@ -64,69 +64,69 @@
       "stale": true
     },
     "retail_fuel": {
-      "retail_diesel_aud_l": 2.44,
-      "retail_diesel_change_7d_pct": -3,
-      "retail_petrol_aud_l": 1.89,
-      "as_of": "2026-12-02",
+      "retail_diesel_aud_l": 2.42,
+      "retail_diesel_change_7d_pct": -1,
+      "retail_petrol_aud_l": 1.92,
+      "as_of": "2026-12-09",
       "source": "https://fuelplan.gov.au/fuel-statistics",
       "cities": {
         "SYD": {
-          "petrol_aud_l": 1.91,
-          "petrol_change_7d_pct": -5,
-          "diesel_aud_l": 2.47,
-          "diesel_change_7d_pct": -3
+          "petrol_aud_l": 1.94,
+          "petrol_change_7d_pct": 1,
+          "diesel_aud_l": 2.44,
+          "diesel_change_7d_pct": -1
         },
         "MEL": {
-          "petrol_aud_l": 1.87,
-          "petrol_change_7d_pct": -5,
+          "petrol_aud_l": 1.93,
+          "petrol_change_7d_pct": 3,
           "diesel_aud_l": 2.46,
-          "diesel_change_7d_pct": -3
+          "diesel_change_7d_pct": 0
         },
         "BRIS": {
-          "petrol_aud_l": 1.91,
-          "petrol_change_7d_pct": -7,
-          "diesel_aud_l": 2.49,
-          "diesel_change_7d_pct": -3
-        },
-        "ADEL": {
-          "petrol_aud_l": 1.84,
-          "petrol_change_7d_pct": -4,
-          "diesel_aud_l": 2.38,
-          "diesel_change_7d_pct": -4
-        },
-        "PER": {
-          "petrol_aud_l": 1.94,
-          "petrol_change_7d_pct": -4,
-          "diesel_aud_l": 2.41,
-          "diesel_change_7d_pct": -3
-        },
-        "CBR": {
-          "petrol_aud_l": 2.09,
-          "petrol_change_7d_pct": -6,
-          "diesel_aud_l": 2.66,
+          "petrol_aud_l": 1.92,
+          "petrol_change_7d_pct": 1,
+          "diesel_aud_l": 2.45,
           "diesel_change_7d_pct": -2
         },
-        "HOB": {
-          "petrol_aud_l": 1.93,
-          "petrol_change_7d_pct": -6,
-          "diesel_aud_l": 2.44,
+        "ADEL": {
+          "petrol_aud_l": 1.85,
+          "petrol_change_7d_pct": 0,
+          "diesel_aud_l": 2.35,
+          "diesel_change_7d_pct": -1
+        },
+        "PER": {
+          "petrol_aud_l": 1.96,
+          "petrol_change_7d_pct": 1,
+          "diesel_aud_l": 2.39,
+          "diesel_change_7d_pct": -1
+        },
+        "CBR": {
+          "petrol_aud_l": 2.03,
+          "petrol_change_7d_pct": -3,
+          "diesel_aud_l": 2.56,
           "diesel_change_7d_pct": -4
         },
+        "HOB": {
+          "petrol_aud_l": 1.97,
+          "petrol_change_7d_pct": 2,
+          "diesel_aud_l": 2.43,
+          "diesel_change_7d_pct": -1
+        },
         "DAR": {
-          "petrol_aud_l": 2.17,
-          "petrol_change_7d_pct": -6,
-          "diesel_aud_l": 2.49,
-          "diesel_change_7d_pct": -5
+          "petrol_aud_l": 2.15,
+          "petrol_change_7d_pct": -1,
+          "diesel_aud_l": 2.42,
+          "diesel_change_7d_pct": -3
         }
       },
-      "stock_outlook": "Stocks of fuel remain healthy, with petrol stocks above average and diesel and jet fuel stocks similar to pre-conflict, long term averages, offering some buffer if future challenges emerge.",
-      "fetched": "2026-12-14T14:14:34+00:00",
+      "stock_outlook": "Clean products include diesel, jet, petrol and blend stocks.",
+      "fetched": "2026-12-15T13:59:27+00:00",
       "stale": false
     }
   },
   "derived": {
-    "brent_aud_c_per_l": 96.6,
-    "us_gulf_ulsd_aud_c_per_l": 128.8
+    "brent_aud_c_per_l": 97.7,
+    "us_gulf_ulsd_aud_c_per_l": 130.2
   },
   "status": {
     "brent_usd_bbl": "ok",
