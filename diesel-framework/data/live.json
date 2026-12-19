@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:12:33+00:00",
+  "updated": "2026-12-19T21:24:03+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -120,7 +120,7 @@
         }
       },
       "stock_outlook": "Clean products include diesel, jet, petrol and blend stocks.",
-      "fetched": "2026-12-19T17:12:03+00:00",
+      "fetched": "2026-12-19T21:23:32+00:00",
       "stale": false
     }
   },
