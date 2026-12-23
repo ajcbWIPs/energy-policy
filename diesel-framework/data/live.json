@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:06:00+00:00",
+  "updated": "2026-12-23T13:54:00+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -14,21 +14,21 @@
       "value": 83.33,
       "as_of": "2026-12-15",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "fetched": "2026-12-23T06:05:27+00:00",
+      "fetched": "2026-12-23T13:53:26+00:00",
       "stale": false
     },
     "us_gulf_ulsd_usd_gal": {
       "value": 2.968,
       "as_of": "2026-12-15",
       "source": "https://fred.stlouisfed.org/series/DDFUELUSGULF",
-      "fetched": "2026-12-23T06:05:27+00:00",
+      "fetched": "2026-12-23T13:53:27+00:00",
       "stale": false
     },
     "usd_per_aud": {
       "value": 0.6475,
       "as_of": "2026-12-18",
       "source": "https://fred.stlouisfed.org/series/DEXUSAL",
-      "fetched": "2026-12-23T06:05:27+00:00",
+      "fetched": "2026-12-23T13:53:27+00:00",
       "stale": false
     },
     "nem": {
@@ -120,7 +120,7 @@
         }
       },
       "stock_outlook": "Clean products include diesel, jet, petrol and blend stocks.",
-      "fetched": "2026-12-23T06:05:29+00:00",
+      "fetched": "2026-12-23T13:53:28+00:00",
       "stale": false
     }
   },
