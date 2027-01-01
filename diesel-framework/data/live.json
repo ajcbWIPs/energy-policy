@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:54:13+00:00",
+  "updated": "2027-01-01T07:00:34+00:00",
   "framework_doc": "https://claude.ai/code/artifact/4ef286f2-95fd-42d2-a0f1-b4cce22dff7a",
   "indicators": {
     "diesel_stock": {
@@ -14,21 +14,21 @@
       "value": 88.09,
       "as_of": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-      "fetched": "2026-12-31T19:53:39+00:00",
+      "fetched": "2027-01-01T07:00:01+00:00",
       "stale": false
     },
     "us_gulf_ulsd_usd_gal": {
       "value": 2.825,
       "as_of": "2026-12-29",
       "source": "https://fred.stlouisfed.org/series/DDFUELUSGULF",
-      "fetched": "2026-12-31T19:53:39+00:00",
+      "fetched": "2027-01-01T07:00:01+00:00",
       "stale": false
     },
     "usd_per_aud": {
       "value": 0.6525,
       "as_of": "2026-12-24",
       "source": "https://fred.stlouisfed.org/series/DEXUSAL",
-      "fetched": "2026-12-31T19:53:40+00:00",
+      "fetched": "2027-01-01T07:00:02+00:00",
       "stale": false
     },
     "nem": {
@@ -121,7 +121,7 @@
       },
       "stock_outlook": "Clean products include diesel, jet, petrol and blend stocks.",
       "fetched": "2026-12-31T19:53:41+00:00",
-      "stale": false
+      "stale": true
     }
   },
   "derived": {
@@ -133,7 +133,7 @@
     "us_gulf_ulsd_usd_gal": "ok",
     "usd_per_aud": "ok",
     "nem": "failed: <urlopen error [Errno -2] Name or service not known>",
-    "retail_fuel": "ok",
+    "retail_fuel": "failed: retail price table not found",
     "diesel_stock": "failed: https://fuelplan.gov.au/fuel-statistics: diesel stock figures not found; https://www.dcceew.gov.au/energy/security/australias-fuel-security/minimum-stockholding-obligation/statistics: The read operation timed out"
   }
 }
